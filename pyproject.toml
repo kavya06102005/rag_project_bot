@@ -1,0 +1,24 @@
+[project]
+name = "rag-project-bot"
+version = "0.1.0"
+description = "Document Q&A with RAG, plus an evaluation harness for chunking strategies"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not model'"
+markers = ["model: loads the real embedding model (run with: pytest -m model)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ANN", "D"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]

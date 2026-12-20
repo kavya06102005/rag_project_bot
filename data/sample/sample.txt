@@ -1,0 +1,31 @@
+# Riverside College Library Guide
+
+This is a fictional document used to demonstrate the chunking strategies.
+
+## 1. Opening hours
+
+The library is open from 8 a.m. to 10 p.m. on weekdays. On Saturdays it opens at 9 a.m. and closes at 6 p.m. It is closed on Sundays, except during the two weeks before final exams, when it opens from 10 a.m. to 8 p.m.
+
+The reading hall on the second floor stays open all night during exam weeks. Students must show their ID card to enter after 10 p.m.
+
+## 2. Borrowing books
+
+Undergraduate students may borrow up to 6 books at a time for 14 days. Postgraduate students may borrow up to 10 books for 30 days. Reference books, marked with a red label, cannot leave the building.
+
+A loan can be renewed twice, online or at the front desk, unless another reader has reserved the book. Reserved books are held at the front desk for 3 days. After that, they are offered to the next person on the list.
+
+### 2.1 Late returns
+
+The fine for a late book is 5 rupees per day, up to a maximum of 200 rupees per book. Borrowing is suspended when unpaid fines exceed 300 rupees. If a book is lost, the borrower must pay its current price plus a processing fee of 100 rupees.
+
+## 3. Study rooms
+
+There are 12 group study rooms on the first floor. Each room seats 6 people and has a whiteboard and a large display. Rooms can be booked online up to 7 days in advance, for a maximum of 2 hours per day.
+
+A booking is cancelled automatically if nobody arrives within 15 minutes. Groups that miss 3 bookings in one semester cannot book again for 30 days.
+
+## 4. Digital resources
+
+Students can read e-books and research journals from anywhere by signing in with their college account. Downloads are limited to 50 articles per day to comply with publisher agreements.
+
+Dr. Mehta, the digital librarian, runs a free workshop on finding research papers on the first Wednesday of every month. No registration is needed.
