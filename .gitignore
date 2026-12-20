@@ -7,3 +7,9 @@ __pycache__/
 .DS_Store
 chroma_db/
 chroma_db_eval/
+
+# Your own documents stay local and are never published
+data/docs/*
+!data/docs/.gitkeep
+# Drafted eval questions are reviewed locally first
+data/eval/candidates.jsonl
